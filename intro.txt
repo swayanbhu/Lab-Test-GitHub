@@ -2,3 +2,9 @@ Hello,
 My name is swayanbhu.
 I am a Computer Science student.
 I am interested in programming and technology.
+
+Skills:
+- Java
+- Git & GitHub
+- Problem Solving
+- Data Structures (Basic)
